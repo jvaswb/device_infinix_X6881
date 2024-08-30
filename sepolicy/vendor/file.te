@@ -38,6 +38,9 @@ type sysfs_OTG_CTL_file, fs_type, sysfs_type;
 # Power
 type sysfs_aichg_file, fs_type, sysfs_type;
 
+# proc_compaction_proactiveness type
+type proc_compaction_proactiveness, fs_type, proc_type;
+
 # Torch
 type sysfs_sub_torch_file, fs_type, sysfs_type;
 type sysfs_tele_torch_file, fs_type, sysfs_type;
