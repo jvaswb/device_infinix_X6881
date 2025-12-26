@@ -383,6 +383,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.power@1.3.vendor
 
+# Power Off Alarm
+PRODUCT_PACKAGES += \
+    PowerOffAlarm
+
 # Power | Dummy mtkperf lib
 PRODUCT_PACKAGES += \
     libmtkperf_client_vendor \
