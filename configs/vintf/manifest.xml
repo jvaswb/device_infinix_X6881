@@ -397,4 +397,11 @@
         </interface>
         <fqname>@1.0::ITui/default</fqname>
     </hal>
+    <hal format="aidl">
+        <name>vendor.tms.tmsnfc_aidl</name>
+        <interface>
+            <name>ITmsNfc</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
 </manifest>
