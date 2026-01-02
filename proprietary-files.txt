@@ -1538,28 +1538,30 @@ vendor/lib64/liburee_meta_drmkeyinstall.so
 
 # Fingerprint
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-mediatek
-vendor/bin/hw/vendor.silead.hardware.fingerprintext@1.0-service
 vendor/etc/vintf/manifest/manifest.xml:vendor/etc/vintf/manifest/manifest_goodix.xml
 vendor/etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service-mediatek.xml
--vendor/etc/vintf/manifest/manifest_silead.xml
 vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-mediatek.rc
 vendor/etc/init/vendor.goodix.rc
-vendor/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc
-vendor/etc/init/vendor.silead.rc
 vendor/lib64/hw/gf_fingerprint.default.so;FIX_SONAME
-vendor/lib64/hw/fingerprint.silead.default.so
 vendor/lib64/libgf_hal.so
-vendor/lib64/libsl_fp_impl.so
 vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint@2.1.so
 vendor/lib64/vendor.mediatek.hardware.biometrics.fingerprint@2.1.so
-vendor/lib64/vendor.silead.hardware.fingerprintext@1.0-adapter-helper.so
-vendor/lib64/vendor.silead.hardware.fingerprintext@1.0.so
 
 # Fingerprint (FOD Trigger)
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.3-service.transsion|6abfd70ff35a187f0b450184276e472a9019292c
 vendor/etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.3-service.transsion.xml|75cbb1f959fb56709ff757549d89e495588744e1
 vendor/etc/init/android.hardware.biometrics.fingerprint@2.3-service.transsion.rc|21b317910a10eff349fed6262c753a0be65dfbcc
 
+# Fingerprint (Silead)
+vendor/bin/hw/vendor.silead.hardware.fingerprintext@1.0-service
+-vendor/etc/vintf/manifest/manifest_silead.xml
+vendor/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc
+vendor/etc/init/vendor.silead.rc
+vendor/lib64/hw/fingerprint.silead.default.so
+vendor/lib64/libsl_fp_impl.so
+vendor/lib64/vendor.silead.hardware.fingerprintext@1.0-adapter-helper.so
+vendor/lib64/vendor.silead.hardware.fingerprintext@1.0.so
+ 
 # Firmware
 vendor/firmware/aw22xxx_fw.bin
 vendor/firmware/aw87xxx_acf.bin
@@ -1854,33 +1856,16 @@ vendor/lib64/vendor.mediatek.hardware.mms@1.6.so
 
 # NFC (NXP)
 vendor/etc/init/init.nxp.nfc.rc
+vendor/etc/libese-tms.conf
 vendor/etc/libnfc-nci.conf
 vendor/etc/libnfc-nxp.conf
 vendor/etc/libnfc-slm.conf
-vendor/libnfc-nxp_RF.conf:vendor/etc/libnfc-nxp_RF.conf
-vendor/lib64/libpn557_fw.so
-
-# NFC (TMS) - from gale-user 15 AP3A.240905.015.A2 OS2.0.205.0.VGPMIXM release-keys
-product/pangu/system/etc/permissions/com.tms.cosdl.xml:system/etc/permissions/com.tms.cosdl.xml|686090b9e8f1243262d00693728ea634fbe47bb7
-product/pangu/system/etc/permissions/com.tms.nfc.xml:system/etc/permissions/com.tms.nfc.xml|864b7bdf7114892ea8e9aaa1605f97913150d61a
-product/pangu/system/framework/com.tms.cosdl.jar:system/framework/com.tms.cosdl.jar|7b325bfc7db0ba342a49f2e0ece0c037611e31c4
-product/pangu/system/framework/com.tms.nfc.jar:system/framework/com.tms.nfc.jar|911c5e54b51b95aaeb8fa846b35e98eb5e58c74a
-vendor/bin/hw/android.hardware.nfc-service-tms|82b34858e59e7feb49e2a466bdc4bf2e4dd3275e
-vendor/etc/SEC_THN31_FW_VTP.txt.bin|155a9a22de791f8eabae0be6ac0e3ecad05b84d0
-vendor/lib64/7816-3-T1.so|3f74384e1cd243409965d6c0ad99b8c9b6d5ce21
-vendor/lib64/nfc_nci.thn31nfc.tms.so|dc0275a1b374de47cfe778c7abd3bb7225ece357|2d79d2922935fb35471a60436589c83033e747f9
-vendor/lib64/tms-cos-dl-common.so|efc74f510da405b9e9f9918ec3d0c65b14ec3209
-vendor/lib64/tms-cos-dl-ree.so|ee40d72a1f5f341b5977e00cc4c45f748a4af9a2
-vendor/lib64/tms-utils.so|c004a65f29ee472fc669bbc1b332b2ed7e8510ee
-vendor/lib64/vendor.tms.tmsnfc_aidl-V1-ndk.so|ef2408829aaf70b446a50f6bf7ec8b346a55f9dd
-vendor/lib64/vendor.tms.tmsnfc@1.0.so|f42b18b24d87bd6c2abaa05ae5c96c67af00b59d
-
-# NFC Configs (TMS)
-vendor/etc/libese-tms.conf
 vendor/etc/libnfc-tms.conf
 vendor/etc/libnfc-tms_RF.conf
 vendor/etc/libnfc-tms_RF_EC2.conf
 vendor/etc/libnfc-tms_RF_GB1.conf
+vendor/libnfc-nxp_RF.conf:vendor/etc/libnfc-nxp_RF.conf
+vendor/lib64/libpn557_fw.so
 
 # Neural Networks
 vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk
