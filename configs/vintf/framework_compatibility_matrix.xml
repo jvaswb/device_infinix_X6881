@@ -27,8 +27,10 @@
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="aidl">
-        <name>vendor.tms.tmsnfc_aidl</name>
+    <hal format="hidl" optional="true">
+        <name>vendor.tms.tmsnfc</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
         <interface>
             <name>ITmsNfc</name>
             <instance>default</instance>

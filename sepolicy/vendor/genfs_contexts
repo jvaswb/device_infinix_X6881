@@ -73,6 +73,11 @@ genfscon sysfs /devices/platform/soc/11f00000.i2c/i2c-7/7-005f/wakeup u:object_r
 genfscon proc /sys/vm/lowmem_reserve_ratio    u:object_r:proc_watermark_boost_factor:s0
 genfscon proc /sys/vm/min_free_kbytes         u:object_r:proc_watermark_boost_factor:s0
 
+# NFC
+genfscon sysfs /nfc/chip_name u:object_r:vendor_sysfs_nfc_chip_name:s0
+genfscon sysfs /devices/platform/soc/11015000.i2c/i2c-3/3-0028/chip_name u:object_r:vendor_sysfs_nfc_chip_name:s0
+genfscon sysfs /devices/platform/11004000.i2c7/i2c-7/7-002b/chip_name u:object_r:vendor_sysfs_nfc_chip_name:s0
+
 # Torch
 genfscon sysfs /devices/virtual/sub_torch/sub_torch/sub_torch_level       u:object_r:sysfs_sub_torch_file:s0
 genfscon sysfs /devices/virtual/tele_torch/tele_torch/tele_torch_level    u:object_r:sysfs_tele_torch_file:s0
