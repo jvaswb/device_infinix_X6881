@@ -5,7 +5,6 @@ import /vendor/etc/init/hw/init.project.rc
 import /vendor/etc/init/hw/init.sensor_2_0.rc
 import /vendor/etc/init/hw/init.mt6789.power.rc
 import /vendor/etc/init/hw/init.modem.rc
-import /vendor/etc/init/hw/init.mt6789.nfc.rc
 
 on init
 # Setup runtime blkio
