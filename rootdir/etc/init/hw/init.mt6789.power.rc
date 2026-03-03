@@ -55,6 +55,9 @@ on init
     write /dev/cpuctl/rt/cpu.shares 20480
     write /dev/cpuctl/rt/cpu.uclamp.latency_sensitive 1
 
+    # system
+    write /dev/cpuctl/system/cpu.shares 20480
+
     # Global Background tasks for best efficiency
     write /dev/cpuctl/background/cpu.uclamp.min 0
     write /dev/cpuctl/background/cpu.uclamp.max 65
@@ -64,7 +67,7 @@ on init
     # System Background tasks for best efficiency
     write /dev/cpuctl/system-background/cpu.uclamp.min 0
     write /dev/cpuctl/system-background/cpu.uclamp.max 80
-    write /dev/cpuctl/system-background/cpu.shares 2048
+    write /dev/cpuctl/system-background/cpu.shares 1024
     write /dev/cpuctl/system-background/cpu.uclamp.latency_sensitive 0
 
     # Camera daemon tasks
@@ -76,19 +79,19 @@ on init
     # dex2oat tasks
     write /dev/cpuctl/dex2oat/cpu.uclamp.min 0
     write /dev/cpuctl/dex2oat/cpu.uclamp.max 90
-    write /dev/cpuctl/dex2oat/cpu.shares 2048
+    write /dev/cpuctl/dex2oat/cpu.shares 512
     write /dev/cpuctl/dex2oat/cpu.uclamp.latency_sensitive 0
 
     # Foreground tasks
     write /dev/cpuctl/foreground/cpu.uclamp.latency_sensitive 1
     write /dev/cpuctl/foreground/cpu.uclamp.max max
-    write /dev/cpuctl/foreground/cpu.shares 10240
+    write /dev/cpuctl/foreground/cpu.shares 20480
 
     # Foreground window tasks
     write /dev/cpuctl/foreground_window/cpu.uclamp.latency_sensitive 1
     write /dev/cpuctl/foreground_window/cpu.uclamp.min 96
     write /dev/cpuctl/foreground_window/cpu.uclamp.max max
-    write /dev/cpuctl/foreground_window/cpu.shares 12288
+    write /dev/cpuctl/foreground_window/cpu.shares 20480
 
     # NeuralNetwork API HAL tasks
     write /dev/cpuctl/nnapi-hal/cpu.uclamp.latency_sensitive 1
