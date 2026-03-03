@@ -465,6 +465,10 @@ PRODUCT_PACKAGES += \
     android.hardware.usb-service.mediatek \
     android.hardware.usb.gadget-service.mediatek
     
+
+# Userdata
+PRODUCT_FS_COMPRESSION := 1
+
 # Vendor service manager
 PRODUCT_PACKAGES += \
     vndservicemanager
