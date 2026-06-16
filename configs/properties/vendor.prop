@@ -330,7 +330,7 @@ ro.surface_flinger.game_default_frame_rate_override=120
 
 # SoC
 ro.soc.manufacturer=Mediatek
-ro.soc.model=MT6789V/CD
+ro.soc.model=MT6789H
 
 # TEE
 ro.vendor.mtk_tee_gp_support=1
