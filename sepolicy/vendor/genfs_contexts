@@ -18,8 +18,7 @@ genfscon sysfs /devices/platform/11270000.ufshci/host0/target0:0:0/0:0:0:2/block
 genfscon sysfs /kernel/tran_display/lcm_name                                                                            u:object_r:sysfs_lcm_name_file:s0
 
 # Extcon
-genfscon sysfs /devices/platform/extcon_usb                                                        u:object_r:sysfs_extcon:s0
-genfscon sysfs /devices/platform/extcon_usb1                                                       u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/extcon_usb1 u:object_r:sysfs_extcon:s0
 
 # Fingerprint
 genfscon proc /fingerprint_status u:object_r:vendor_proc_fingerprint:s0
