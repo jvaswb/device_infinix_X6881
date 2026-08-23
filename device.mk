@@ -507,6 +507,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libwifi-hal-wrapper \
     android.hardware.wifi-service \
+    wlan_assistant \
     wpa_supplicant \
     lib_driver_cmd_mt66xx \
     hostapd
