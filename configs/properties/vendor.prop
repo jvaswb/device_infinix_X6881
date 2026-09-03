@@ -104,6 +104,7 @@ ro.hardware.gatekeeper=trustonic
 
 # Graphics
 debug.cpurend.vsync=false
+debug.renderengine.blur_algorithm=kawase2_fix_aliasing
 debug.mediatek.disp_decompress=1
 debug.hwui.initialize_gl_always=1
 debug.graphics.game_default_frame_rate.disabled=true
