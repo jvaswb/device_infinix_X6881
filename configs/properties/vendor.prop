@@ -105,6 +105,7 @@ ro.hardware.gatekeeper=trustonic
 # Graphics
 debug.cpurend.vsync=false
 debug.mediatek.disp_decompress=1
+debug.hwui.initialize_gl_always=1
 debug.graphics.game_default_frame_rate.disabled=true
 debug.mediatek.appgamepq_compress=1
 graphics.gpu.profiler.support=true
