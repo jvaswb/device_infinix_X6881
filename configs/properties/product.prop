@@ -1,6 +1,3 @@
-# Animation
-persist.sys.activity_anim_perf_override=true
-
 # LMKD
 ro.lmk.kill_heaviest_task=false
 ro.lmk.use_psi=true
