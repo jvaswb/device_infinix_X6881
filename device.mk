@@ -446,6 +446,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek \
     hardware/mediatek/libaedv \
     hardware/mediatek/libmtkperf_client \
+    hardware/mediatek/wlan/wifi_hal \
     hardware/google/interfaces \
     hardware/google/pixel \
     hardware/google/pixel/pixelstats \
@@ -505,11 +506,14 @@ PRODUCT_PACKAGES += \
     
 # Wi-Fi
 PRODUCT_PACKAGES += \
-    libwifi-hal-wrapper \
+    libwifi-hal-mediatek:64 \
     android.hardware.wifi-service \
     wlan_assistant \
     wpa_supplicant \
     hostapd
+
+PRODUCT_PACKAGES += \
+    wpa_supplicant.conf
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/infinix/X6881/X6881-vendor.mk)
