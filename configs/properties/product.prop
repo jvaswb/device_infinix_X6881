@@ -1,6 +1,18 @@
 # Animation
 persist.sys.activity_anim_perf_override=true
 
+# LMKD
+ro.lmk.kill_heaviest_task=false
+ro.lmk.use_psi=true
+ro.lmk.use_minfree_levels=false
+ro.lmk.reorder_apps=true
+ro.lmk.kill_timeout_ms=500
+ro.lmk.thrashing_limit=40
+ro.lmk.thrashing_limit_decay=30
+ro.lmk.downgrade_pressure=25
+ro.lmk.upgrade_pressure=80
+ro.lmk.swap_free_low_percentage=15
+
 # Skia tracing
 debug.hwui.skia_tracing_enabled=false
 debug.hwui.skia_use_perfetto_track_events=false
