@@ -509,7 +509,6 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     wlan_assistant \
     wpa_supplicant \
-    lib_driver_cmd_mt66xx \
     hostapd
 
 # Inherit the proprietary files
