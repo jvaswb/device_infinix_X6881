@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise, are
-## from X6881-H8916ABCDEFGHIJ-U-BASE-251014V1011
+## from X6881-H8916ABCDEFGHIJ-U-OP-260410V935
 
 dpm.img;AB
 gz.img;AB

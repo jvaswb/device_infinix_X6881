@@ -1,4 +1,4 @@
-## x6881 package version: X6881-H8916ABCDEFGHIJ-U-BASE-251014V1011, unless stated otherwise
+## x6881 package version: X6881-H8916ABCDEFGHIJ-U-OP-260410V935, unless stated otherwise
 
 # APU
 vendor/etc/vintf/manifest/manifest_apuware_apusys.xml
